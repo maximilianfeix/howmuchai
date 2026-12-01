@@ -44,7 +44,7 @@ jobs:
       - name: Build site
         run: npm run site
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist/site
       - name: Alert on failure
